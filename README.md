@@ -4,8 +4,9 @@ An Android application built with **Kotlin**, **XML Layouts (Material 3)**, **Vi
 
 ---
 
-<<<<<<< HEAD
 ## Screenshots
+
+Project details
 
 | Welcome | Login | Register |
 | :---: | :---: | :---: |
