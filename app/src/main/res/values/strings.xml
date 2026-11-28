@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Lab &amp; Lecture Hall Reservation</string>
+    <string name="welcome_title">Campus Space\nReservation</string>
+    <string name="welcome_subtitle">Book university laboratories and lecture halls, view today\'s schedule, and manage your academic reservations in one place.</string>
+    <string name="welcome_badge">UNIVERSITY RESERVATION PORTAL</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="welcome_footer">Academic Year 2026/2027 • Secure Campus Access</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in with your University ID to check today\'s lab and lecture hall schedule.</string>
+    <string name="hint_user_id">User ID (e.g. CS2026001)</string>
+    <string name="hint_password">Password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="register_now">Register</string>
+
+    <!-- Register -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Register your student or lecturer profile to reserve labs and lecture halls.</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">University Email</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login_now">Sign In</string>
+
+    <!-- Dashboard -->
+    <string name="todays_schedule">Today\'s Schedule</string>
+    <string name="filter_course">Select Course</string>
+    <string name="all_courses">All Courses</string>
+    <string name="btn_check">Check</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_book">Book Hall</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Details -->
+    <string name="details_title">Reservation Details</string>
+    <string name="btn_check_in">Confirm Check-In</string>
+    <string name="btn_checked_in">Checked In</string>
+    <string name="btn_cancel_reservation">Cancel Reservation</string>
+</resources>
