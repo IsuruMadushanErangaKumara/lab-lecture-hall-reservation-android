@@ -18,8 +18,6 @@ Project details
 
 ---
 
-=======
->>>>>>> 701c7d5057a4f0d82e5657b8dbe6b9b6df42b3c9
 ## Features
 
 ### 1. Welcome Screen (`WelcomeActivity`)
